@@ -133,7 +133,7 @@ static void *arena_alloc_aligned(Arena *arena, size_t size, size_t align);
  *   A mark value representing the current offset. Use with arena_release
  *   to restore the arena to this state.
  */
-inline size_t arena_mark(const Arena *arena);
+static inline size_t arena_mark(const Arena *arena);
 
 /* arena_release - Restore the arena to a previously marked position
  *
@@ -145,7 +145,7 @@ inline size_t arena_mark(const Arena *arena);
  *       backing buffer is not freed. Pointers to discarded memory
  *       become invalid.
  */
-inline void arena_release(Arena *arena, size_t mark);
+static inline void arena_release(Arena *arena, size_t mark);
 
 #ifdef ARENA_IMPLEMENTATION
 
